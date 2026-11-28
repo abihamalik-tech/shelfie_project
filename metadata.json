@@ -1,0 +1,6 @@
+{
+  "name": "ShopWatch",
+  "description": "AI-powered retail video intelligence platform with anonymous customer tracking, zone heatmaps, queue analytics, grounded operational insights, and blockchain report auditability.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
